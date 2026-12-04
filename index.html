@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Imran Ali | Data Analyst</title>
+<meta name="description" content="Data analyst: SQL, Python and Power BI reporting for marketing, sales, inventory and public-sector quality programs.">
+<meta property="og:title" content="Md Imran Ali | Data Analyst">
+<meta property="og:description" content="SQL, Python and Power BI reporting that teams use to decide what to restock, where to spend and what to fix.">
+<meta name="theme-color" content="#F5F7FA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23152238'/%3E%3Cpath d='M9 24v-7M16 24V11M23 24V7' stroke='%23FFE45C' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Recursive:wght,MONO@300..800,0..1&display=swap">
+<style>
+:root{
+  --paper:#F5F7FA;--panel:#FFF;--wash:#EDF1F5;--rule:#D9E0E8;
+  --ink:#152238;--muted:#566275;--key:#2747C9;--good:#0B7A55;--hl:#FFE45C;
+  --sans:"Recursive",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"Recursive",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --pad:clamp(1.25rem,4vw,3rem);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--sans)}
+h1,h2,h3{margin:0;line-height:1.15}
+a{color:inherit}
+::selection{background:var(--hl);color:var(--ink)}
+:focus-visible{outline:3px solid var(--key);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:.75rem;top:-4rem;z-index:20;padding:.5rem .8rem;border-radius:6px;background:var(--ink);color:#fff}
+.skip:focus{top:.75rem}
+.wrap{max-width:72rem;margin-inline:auto;padding-inline:var(--pad)}
+.ruled{background:linear-gradient(var(--rule),var(--rule)) 50% 0/calc(100% - 2*var(--pad)) 1px no-repeat}
+pre,code,.grid th{font-family:var(--mono);font-variation-settings:"MONO" 1}
+.k{color:var(--key);font-weight:700}
+
+/* header */
+.top{position:sticky;top:0;z-index:10;background:rgba(245,247,250,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:.5rem 1.75rem;padding-block:.7rem}
+.brand{margin-right:auto;font-weight:750;text-decoration:none}
+.nav{display:flex;gap:1.5rem}
+.nav a{color:var(--muted);text-decoration:none}
+.nav a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:.75rem 1.15rem;border:1.5px solid var(--ink);border-radius:6px;background:var(--ink);color:#fff;font-weight:650;text-decoration:none}
+.btn:hover{background:var(--key);border-color:var(--key)}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn.alt:hover{background:var(--panel);border-color:var(--ink)}
+.btn.sm{padding:.4rem .75rem;font-size:.875rem}
+
+/* hero */
+.hero{display:grid;gap:clamp(2.5rem,5vw,4.5rem);align-items:center;padding-block:clamp(3.5rem,9vw,7rem) clamp(3.5rem,8vw,6rem)}
+.hero h1{font-size:clamp(2.75rem,6.5vw,3rem);font-weight:800;letter-spacing:-.035em;line-height:.98}
+.lede{max-width:36ch;margin:1.5rem 0 2rem;font-size:clamp(1.15rem,1.7vw,1.375rem);line-height:1.5}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem}
+.query{margin:0;overflow:hidden;background:var(--panel);border:1.5px solid var(--ink);border-radius:10px}
+.sql{margin:0;padding:1.25rem 1.4rem;overflow-x:auto;border-bottom:1px solid var(--rule);font-size:clamp(.875rem,1.3vw,1.0625rem);font-weight:500;line-height:1.75}
+.grid{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.grid th,.grid td{padding:.75rem 1.1rem;border-bottom:1px solid var(--rule);text-align:left}
+.grid th{background:var(--wash);color:var(--muted);font-size:.8125rem;font-weight:600}
+.grid .n{width:2.75rem;padding-right:0;color:var(--muted);font-size:.875rem;text-align:right}
+.grid .v{text-align:right}
+.grid td.v{color:var(--good);font-size:clamp(1.25rem,2vw,1.6rem);font-weight:750;letter-spacing:-.01em}
+.status{position:relative;margin:0;padding:.55rem 1.1rem;background:var(--wash);color:var(--muted);font-size:.8125rem}
+.status .busy{position:absolute;left:1.1rem;opacity:0}
+
+/* sections */
+.sec{display:grid;gap:1.25rem 3rem;padding-block:clamp(3.5rem,7vw,5.5rem);scroll-margin-top:4rem}
+.sec>h2{font-size:1.5rem;font-weight:750;letter-spacing:-.015em}
+.item+.item{margin-top:2.75rem}
+.proj+.proj{margin-top:3.5rem}
+.compact .item+.item{margin-top:1.5rem}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15rem 1.5rem}
+.head h3{font-size:1.3125rem;font-weight:700;letter-spacing:-.01em}
+.when{color:var(--muted);font-size:.9375rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.meta{margin:.2rem 0 .9rem;color:var(--muted)}
+.item ul{max-width:68ch;margin:0;padding-left:1.15rem}
+.item li{margin:.4rem 0;padding-left:.2rem}
+.item li::marker{color:var(--muted)}
+.hlink{color:var(--ink);font-weight:600;text-decoration:none;background:linear-gradient(var(--hl),var(--hl)) 0 100%/100% .4em no-repeat}
+.hlink:hover{background-size:100% 100%}
+.more{margin:1.1rem 0 0}
+
+/* projects */
+.proj{display:grid;gap:1.5rem 2.5rem}
+.panel{align-self:start;margin:0;padding:1.2rem 1.25rem;background:var(--panel);border:1px solid var(--rule);border-radius:8px}
+.panel pre{margin:0;overflow-x:auto;font-size:clamp(.75rem,2.9vw,.8125rem);line-height:1.9}
+.panel figcaption{margin-top:.9rem;padding-top:.75rem;border-top:1px solid var(--rule);color:var(--muted);font-size:.8125rem}
+.finding{margin:0;line-height:1.45}
+.finding+.finding{margin-top:.9rem}
+.bar{display:flex;height:.85rem;margin:.9rem 0 .4rem;overflow:hidden;border-radius:3px;background:var(--wash)}
+.bar span{width:65.7%;background:var(--ink)}
+.barlab{display:flex;justify-content:space-between;margin:0;color:var(--muted);font-size:.8125rem}
+
+/* skills, contact, footer */
+.skills{display:grid;gap:.3rem 2rem;max-width:54rem;margin:0}
+.skills dt{font-weight:700}
+.skills dd{margin:0 0 1rem}
+.note{margin:0 0 .5rem;color:var(--muted)}
+.mail{font-size:clamp(1.5rem,4.2vw,2.75rem);font-weight:750;letter-spacing:-.025em;line-height:1.25;overflow-wrap:anywhere}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin:1.75rem 0 0;padding:0;list-style:none;color:var(--muted)}
+.links a{color:var(--ink);text-underline-offset:3px}
+.foot{padding-block:2rem 3rem;color:var(--muted);font-size:.875rem}
+.foot p{margin:0}
+
+@media (min-width:640px){.skills{grid-template-columns:10rem minmax(0,1fr);row-gap:1.1rem}.skills dd{margin:0}}
+@media (min-width:860px){.sec{grid-template-columns:10.5rem minmax(0,1fr)}.sec>h2{position:sticky;top:5.5rem;align-self:start}}
+@media (min-width:960px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}}
+@media (min-width:1080px){.proj{grid-template-columns:minmax(0,1fr) 22rem}}
+@media (max-width:639px){.top .wrap{flex-wrap:wrap}.nav{order:3;width:100%;overflow-x:auto;gap:1.25rem}}
+
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  .grid tbody td{animation:arrive 1s ease-out both;animation-delay:calc(.45s + var(--i)*.14s)}
+  .status .busy{animation:hide 1.2s steps(1,end) both}
+  .status .done{animation:show .25s 1.2s both}
+  .hlink{transition:background-size .2s}
+}
+@keyframes arrive{0%{opacity:0;background-color:var(--hl)}30%{opacity:1;background-color:var(--hl)}100%{opacity:1;background-color:transparent}}
+@keyframes hide{from{opacity:1}to{opacity:0}}
+@keyframes show{from{opacity:0}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Md Imran Ali</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn sm" href="resume.pdf" download>Resume (PDF)</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap" aria-label="Introduction">
+    <div>
+      <h1>Md Imran Ali</h1>
+      <p class="lede">Data analyst with 2+ years of experience. I build the SQL, Python and Power BI reporting that teams use to decide what to restock, where to spend and what to fix.</p>
+      <div class="cta">
+        <a class="btn" href="resume.pdf" download>Download resume</a>
+        <a class="btn alt" href="mailto:djtrimranali@gmail.com">Email me</a>
+      </div>
+    </div>
+
+    <figure class="query">
+<pre class="sql"><code><span class="k">SELECT</span> metric, pct_change
+  <span class="k">FROM</span> imran.impact
+ <span class="k">ORDER BY ABS</span>(pct_change) <span class="k">DESC</span>;</code></pre>
+      <table class="grid">
+        <caption class="sr">Measured results from my work</caption>
+        <thead><tr><th class="n"><span class="sr">Row</span></th><th>metric</th><th class="v">pct_change</th></tr></thead>
+        <tbody>
+          <tr style="--i:0"><td class="n">1</td><td>Manual reporting time</td><td class="v">&minus;40%</td></tr>
+          <tr style="--i:1"><td class="n">2</td><td>Cleanliness rankings (25+ ULBs)</td><td class="v">+20%</td></tr>
+          <tr style="--i:2"><td class="n">3</td><td>Replenishment accuracy</td><td class="v">+15%</td></tr>
+          <tr style="--i:3"><td class="n">4</td><td>Stockouts</td><td class="v">&minus;8%</td></tr>
+        </tbody>
+      </table>
+      <p class="status"><span class="busy" aria-hidden="true">Running query&hellip;</span><span class="done">4 rows returned</span></p>
+    </figure>
+  </section>
+
+  <section class="sec wrap ruled" id="work" aria-labelledby="work-h">
+    <h2 id="work-h">Work</h2>
+    <div>
+      <article class="item">
+        <div class="head"><h3>Data Analyst</h3><span class="when">Dec 2025 &ndash; present</span></div>
+        <p class="meta">Looms and Berries LLP, Bengaluru</p>
+        <ul>
+          <li>Built and maintain 10+ interactive Power BI dashboards for marketing, sales and inventory teams.</li>
+          <li>Extract, transform and analyze 1M+ records in SQL and Python for cross-functional reporting.</li>
+          <li>Marketing dashboards track 50+ campaigns across channels and improve spend visibility.</li>
+          <li>Sales dashboards cover 700+ SKUs: revenue, sales volume and SKU-level trends.</li>
+          <li>Stock replenishment analytics cut stockouts by 8% and improved replenishment accuracy by 15%.</li>
+          <li>Automated repetitive reporting in Python, cutting manual effort by 6% and saving 5+ hours a week.</li>
+        </ul>
+      </article>
+      <article class="item">
+        <div class="head"><h3>Project Coordinator</h3><span class="when">Aug 2023 &ndash; Nov 2024</span></div>
+        <p class="meta">Quality Council of India, New Delhi</p>
+        <ul>
+          <li>Built Power BI dashboards tracking sanitation KPIs across 25+ urban local bodies, contributing to a 20% improvement in cleanliness rankings.</li>
+          <li>Ran quality audits and tracked compliance data across multiple states with 98% accuracy.</li>
+          <li>Built Excel dashboards and billing reports that cut manual reporting time by 40%.</li>
+          <li>Resolved 75%+ of vendor data discrepancies within deadline, speeding up vendor onboarding.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec wrap ruled" id="projects" aria-labelledby="projects-h">
+    <h2 id="projects-h">Projects</h2>
+    <div>
+      <article class="item proj">
+        <div>
+          <div class="head"><h3>Amazon Ads Performance Dashboard</h3><span class="when">May 2026</span></div>
+          <p class="meta">Power BI, SQL, Python</p>
+          <ul>
+            <li>Interactive Power BI dashboard tracking ad spend, sales, impressions, clicks, ACOS, ROAS, CTR and CPC.</li>
+            <li>DAX measures and a data model that surface advertising KPIs and campaign-level trends.</li>
+            <li>Power Query transformations that streamline the reporting workflow.</li>
+          </ul>
+          <p class="more"><a class="hlink" href="https://github.com/CodeAli56/Amazon-Ads">View code on GitHub</a></p>
+        </div>
+        <figure class="panel">
+<pre><code>ACOS = <span class="k">DIVIDE</span>([Spend], [Sales])
+ROAS = <span class="k">DIVIDE</span>([Sales], [Spend])
+CTR  = <span class="k">DIVIDE</span>([Clicks], [Impressions])
+CPC  = <span class="k">DIVIDE</span>([Spend], [Clicks])</code></pre>
+          <figcaption>Core KPI measures in DAX</figcaption>
+        </figure>
+      </article>
+
+      <article class="item proj">
+        <div>
+          <div class="head"><h3>Vendor Performance Analysis</h3><span class="when">Sep 2025</span></div>
+          <p class="meta">Python, SQL, Power BI, Excel</p>
+          <ul>
+            <li>Analyzed vendor transactions with Python (Pandas, NumPy, Seaborn), SQL/SQLite and Power BI to evaluate sales, profit margins and inventory efficiency.</li>
+            <li>Built Excel dashboards (pivot tables, XLOOKUP, conditional formatting) for vendor-wise sales, margins and stock turnover.</li>
+            <li>Applied A/B testing to validate differences in vendor profit margins.</li>
+          </ul>
+          <p class="more"><a class="hlink" href="https://github.com/CodeAli56/Vendor-Performance-Analysis">View code on GitHub</a></p>
+        </div>
+        <figure class="panel">
+          <p class="finding"><b>&#8377;22.7 Cr</b> of unsold inventory identified.</p>
+          <p class="finding">Top vendors account for <b>65.7%</b> of purchases.</p>
+          <div class="bar" role="img" aria-label="Top vendors 65.7% of purchases, all other vendors 34.3%"><span></span></div>
+          <p class="barlab" aria-hidden="true"><span>Top vendors</span><span>All others</span></p>
+          <figcaption>Key findings</figcaption>
+        </figure>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec wrap ruled" id="skills" aria-labelledby="skills-h">
+    <h2 id="skills-h">Skills</h2>
+    <dl class="skills">
+      <dt>Analysis</dt><dd>Python (Pandas, NumPy, Matplotlib, Seaborn), SQL, EDA, ETL, data pipelines, statistical analysis</dd>
+      <dt>Databases</dt><dd>MySQL, SQLite, window functions, joins, aggregations, subqueries</dd>
+      <dt>BI and reporting</dt><dd>Power BI, DAX, Power Query, Excel (PivotTables, XLOOKUP, VLOOKUP), KPI reporting and automation</dd>
+      <dt>Tools</dt><dd>Git, GitHub, Jira, TaskOPad</dd>
+      <dt>Strengths</dt><dd>Data storytelling, data visualization, business intelligence, analytical thinking, problem-solving</dd>
+    </dl>
+  </section>
+
+  <section class="sec wrap ruled" id="education" aria-labelledby="edu-h">
+    <h2 id="edu-h">Education</h2>
+    <div class="compact">
+      <article class="item">
+        <div class="head"><h3>B.Sc. (Hons) Electronics</h3><span class="when">2018 &ndash; 2021</span></div>
+        <p class="meta">University of Delhi, CGPA 8.135</p>
+      </article>
+      <article class="item">
+        <div class="head"><h3>Data Analytics Certificate</h3><span class="when">2024 &ndash; 2025</span></div>
+        <p class="meta">Coding Ninjas. <a class="hlink" href="https://github.com/CodeAli56/Certificates">View certificate</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec wrap ruled" id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Contact</h2>
+    <div>
+      <p class="note">Email is the fastest way to reach me.</p>
+      <a class="hlink mail" href="mailto:djtrimranali@gmail.com">djtrimranali@gmail.com</a>
+      <ul class="links">
+        <li><a href="tel:+918527196766">+91 85271 96766</a></li>
+        <li><a href="https://www.linkedin.com/in/md-imran-ali56/">LinkedIn</a></li>
+        <li><a href="https://github.com/CodeAli56?tab=repositories">GitHub</a></li>
+        <li>New Delhi, India</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot wrap ruled"><p>&copy; <span id="y">2026</span> Md Imran Ali</p></footer>
+<script>document.getElementById("y").textContent=new Date().getFullYear()</script>
+</body>
+</html>
